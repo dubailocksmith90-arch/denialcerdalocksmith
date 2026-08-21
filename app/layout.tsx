@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     images: ['/opengraph-image'],
   },
   verification: {
-    google: 'Dz85q464H-B1KDt6dnaypwFxIdqp3NLGbmJ2wdAP2Mk',
+    google: 'XUSpG3eN90X6_5w1YsY8ofHSUJP9TcNyW-4-vUxM_yA',
   },
   other: {
     'geo.region': 'US-FL',
